@@ -96,6 +96,9 @@ Our objective is not to introduce or create a new data format, but rather to lev
 
 # Outreach events 2026
 
+- SIGGRPH 2026, MSF BoF
+  - Web of Worlds Talk [Slides with demo videos](https://docs.google.com/presentation/d/e/2PACX-1vRZ4VwFoxtytn3cTv7QJkwze6ptBC-TrFego-96t1mJNLtIpeHA7wbBaEShcjWE4oGysYUdmGyx6xI1/pub?start=false&loop=false&delayms=3000) [Video](https://www.youtube.com/watch?v=N2_lb77gKQ8)
+    - Web3D consortium, Threedy   
 - IEEE ISMAR 2026, [XWORLDS' Workshop](https://websites.fraunhofer.de/xworlds26/), Bari, Italy, 5-9 Oct.
   - The Web of Worlds – Towards a Referential Architecture for Open Spatial Worlds
     - Fraunhofer, DFI, Web3D, Portable Kingdom, Threedy
